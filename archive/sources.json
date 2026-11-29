@@ -1,0 +1,324 @@
+{
+  "version": "20261125-0771d5ca",
+  "retrieved": "2026-11-29",
+  "files": [
+    {
+      "name": "api/version.json",
+      "url": "https://api.uis.unesco.org/api/public/versions/default",
+      "bytes": 517,
+      "sha256": "5ff6bbb7fbc952e31acc7b83717616cbf1defb84ab55ea3a25e27376d3684b3e"
+    },
+    {
+      "name": "api/geounits.json",
+      "url": "https://api.uis.unesco.org/api/public/definitions/geounits?version=20261125-0771d5ca",
+      "bytes": 39992,
+      "sha256": "2c47d42f82b6c5b2227ac3b270a1bdcdd2da694d00b78c5477633256924c452c"
+    },
+    {
+      "name": "api/LR.AG15T99.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=LR.AG15T99&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1486070,
+      "sha256": "c8d85cf4fb45be6ab14a6e7af0d01b183e102396e3af7e6a058422f678748c43"
+    },
+    {
+      "name": "api/LR.AG15T99.F.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=LR.AG15T99.F&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1499106,
+      "sha256": "a511f97242c7b892930b4545ec784422473a3bb7ce1c639ea02db6111e1a280b"
+    },
+    {
+      "name": "api/LR.AG15T99.M.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=LR.AG15T99.M&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1501592,
+      "sha256": "a73d5116a1751a71c9bffc1bbc69336091dce7fc669e743248425fc277de5bfa"
+    },
+    {
+      "name": "api/LR.AG15T24.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=LR.AG15T24&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1509857,
+      "sha256": "3d46a3fdbb9e185176b3927fe4c38a7078b9bb380a6aa1f9c19fdcfa62513d5b"
+    },
+    {
+      "name": "api/LR.AG15T24.F.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=LR.AG15T24.F&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1531403,
+      "sha256": "623e1924baa74a4e2488533314d6bd2773d41163f260ff3ac142dfe1828857d0"
+    },
+    {
+      "name": "api/LR.AG15T24.M.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=LR.AG15T24.M&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1525386,
+      "sha256": "0ae1c09b5f1a79b9f4663d068d47426a4130cb0849607761ba63d6681a81ea5a"
+    },
+    {
+      "name": "api/ROFST.1.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.1.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 770010,
+      "sha256": "91bcf8db007fe07a1b6e9feca3dcb1da04160fd2f643e2d490c2e2651c2d1d04"
+    },
+    {
+      "name": "api/ROFST.1.F.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.1.F.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 642144,
+      "sha256": "be3a8dcf397e6fd1e21887f9433145139e877f9925cc1a465cea522e6c48568f"
+    },
+    {
+      "name": "api/ROFST.1.M.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.1.M.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 641731,
+      "sha256": "d6ca91eb6be39bac193d33fa8b16ae9beae348527eb4ae2c987ab03896e55bc4"
+    },
+    {
+      "name": "api/ROFST.2.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.2.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 564669,
+      "sha256": "66d209af5f0af23cc14110a4379b0291c271c33f20d9d668ca8d74245d5ac3c6"
+    },
+    {
+      "name": "api/ROFST.2.F.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.2.F.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 496638,
+      "sha256": "2ed5f0d99ac207793c5cfc2d98e0fbc64cc0543fb9629fcef951862bab880412"
+    },
+    {
+      "name": "api/ROFST.2.M.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.2.M.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 495432,
+      "sha256": "06b8fbdea0532979ee523ca0a7c7dafb7babacdae16ae316ccbe1492f67ee7ac"
+    },
+    {
+      "name": "api/ROFST.3.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.3.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 544567,
+      "sha256": "aa8045f291c496f0611f1ba5e2632c8dae6816d1c92a22fe29e8b8ba17d29b74"
+    },
+    {
+      "name": "api/ROFST.3.F.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.3.F.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 527575,
+      "sha256": "5d8f985380513187d2c9cb2dbfa361790376c618de4e3f6d760beeb6f80cf29d"
+    },
+    {
+      "name": "api/ROFST.3.M.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.3.M.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 526929,
+      "sha256": "9fa9d639c35425c68aea28d0b77e46960694145138225237e000dd479cbd7b18"
+    },
+    {
+      "name": "api/ROFST.1T3.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.1T3.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 382619,
+      "sha256": "43e62025a8ac2d166ade02246f83fd1913bf471d1f0f629b388af936cb1a9ff0"
+    },
+    {
+      "name": "api/ROFST.1T3.F.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.1T3.F.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 363937,
+      "sha256": "e101ba400b6c27a7d46892f1b1cb8334df609ce6a4c690c5c84d319fce664a54"
+    },
+    {
+      "name": "api/ROFST.1T3.M.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=ROFST.1T3.M.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 364087,
+      "sha256": "2d590f3b38200cf7091bd027a11cd4b7573af743b4373b4d838c5c0f3c961671"
+    },
+    {
+      "name": "api/OFST.1.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=OFST.1.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 705284,
+      "sha256": "6ae2e97a4114073cabe840d41a5dca82ffba0e9eda913e8cb6ace2a853f820da"
+    },
+    {
+      "name": "api/OFST.1.F.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=OFST.1.F.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 588675,
+      "sha256": "7996b9191d99dab7d3c4f7338a9985aa5cd45f7d6e2b37df7d405f58aa2006c2"
+    },
+    {
+      "name": "api/OFST.1.M.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=OFST.1.M.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 588465,
+      "sha256": "be30c44c341ccc548f3940cf3b619602188d235025715df67f432ce00438656f"
+    },
+    {
+      "name": "api/OFST.2.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=OFST.2.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 520834,
+      "sha256": "9f78fed807fa467427d24b95cca85e61ab1ddb73a0adafa9752dc261c4c07916"
+    },
+    {
+      "name": "api/OFST.2.F.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=OFST.2.F.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 459345,
+      "sha256": "94df622f190c75417b3e37b994058fb0b478be5e5126620f5914a5d71173bdc9"
+    },
+    {
+      "name": "api/OFST.2.M.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=OFST.2.M.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 458237,
+      "sha256": "596936ad3e65ff0904f18a4a34164d8b1e0caa01aae359e4cd93b6d6771056c0"
+    },
+    {
+      "name": "api/OFST.3.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=OFST.3.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 503277,
+      "sha256": "1bba5341014688c906fe1c52f326d9d9e952a41db48494fd9da4a386c3343baa"
+    },
+    {
+      "name": "api/OFST.3.F.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=OFST.3.F.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 488555,
+      "sha256": "ca50ad170c0348b1bc3cd63493379f8ddf2ed7680d0b7e12edc17f9859e241dd"
+    },
+    {
+      "name": "api/OFST.3.M.CP.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=OFST.3.M.CP&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 488450,
+      "sha256": "336142e8e91f48f02a3eff8c14fc2f8c5e7896900cf46e08da7448cc78c14120"
+    },
+    {
+      "name": "api/CR.1.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.1&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 368152,
+      "sha256": "8ad6ff7d46ef0b56fc5e5b4d5346c4639cadee11728904336e6ef63fe2b5e31d"
+    },
+    {
+      "name": "api/CR.1.F.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.1.F&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 375349,
+      "sha256": "1dfedcce6be8065d4fc4603a85c3403b5b295c80dafb2e9f698a05c03e120254"
+    },
+    {
+      "name": "api/CR.1.M.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.1.M&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 371958,
+      "sha256": "d00c4a9a8831ccdf6f6fab44e1686a2873b4348e58feb00cd9926933975763ca"
+    },
+    {
+      "name": "api/CR.2.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.2&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 391361,
+      "sha256": "f03a535f1ce85d4e7dd3e6a1d4e2b267fde849d8644c6d44e967463bbdd141ec"
+    },
+    {
+      "name": "api/CR.2.F.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.2.F&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 399918,
+      "sha256": "8d426bd6fdbfe1550796ec41b66bc59c946675607cb2d00f3edbfb114255148b"
+    },
+    {
+      "name": "api/CR.2.M.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.2.M&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 398015,
+      "sha256": "43ea433fa37d84da862dd6320258bdb766ed18a66934f46b8d6aa0b9032e05ad"
+    },
+    {
+      "name": "api/CR.3.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.3&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 403822,
+      "sha256": "3ac093c4a34e6998e07c24cede63f76802c40b9c103e8ee3ce52cee14e86a530"
+    },
+    {
+      "name": "api/CR.3.F.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.3.F&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 409038,
+      "sha256": "9c83b98cd5d678c211718b18daa6da0635cc65243bd410826cdd70d77b0cdc9d"
+    },
+    {
+      "name": "api/CR.3.M.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=CR.3.M&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 403698,
+      "sha256": "214e90228a072379498c4506b621c720601e780afa7f46cdf2867eb32c549852"
+    },
+    {
+      "name": "api/GER.1.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.1&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 2697103,
+      "sha256": "9743e8f7dd81b8cb97d244fb7378b9709902bd318856a7a56cb07f4186254021"
+    },
+    {
+      "name": "api/GER.1.F.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.1.F&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 2659895,
+      "sha256": "03e32ebf8d334499cd9de9000b115d115fd65fe313b8dc07c6d95513a0738189"
+    },
+    {
+      "name": "api/GER.1.M.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.1.M&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 2660180,
+      "sha256": "493491fe6fad8694cba35999172f1f01e416275780bd35060e9bd61e01a8ec89"
+    },
+    {
+      "name": "api/GER.2.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.2&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1490554,
+      "sha256": "1af51d2c9a2c9f27a1db60a1013d61cb789820c521e119c1b3f58325027037b6"
+    },
+    {
+      "name": "api/GER.2.F.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.2.F&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1504989,
+      "sha256": "382cdad59bd631ae181a2be71a5f28ca03c1ef17529377f975aecec6b5b2ac3c"
+    },
+    {
+      "name": "api/GER.2.M.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.2.M&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1504577,
+      "sha256": "d8e2520e0e2a5ea13f066560001d17b5b778e3597d8b6f9e01bfad5f14ffd201"
+    },
+    {
+      "name": "api/GER.3.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.3&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1451832,
+      "sha256": "9fe6347ac9b5bf1ffa51d1ffda4673dbbdc21107d9594747262a5efdcd105ad0"
+    },
+    {
+      "name": "api/GER.3.F.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.3.F&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1460780,
+      "sha256": "de34d71968a342b106ce3da378f2469ca30961ec9b8979e1d1a3a797406dd740"
+    },
+    {
+      "name": "api/GER.3.M.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.3.M&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 1459848,
+      "sha256": "125243e9601525080a0a67fb56df7c9341aa127e2f147c78b9cd8e6e266dae35"
+    },
+    {
+      "name": "api/GER.5T8.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.5T8&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 2557095,
+      "sha256": "ab63347637f8bb843ff48f6140bab0b6249c8861748e21fdb8a29d67d0b85470"
+    },
+    {
+      "name": "api/GER.5T8.F.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.5T8.F&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 2480385,
+      "sha256": "1529a6740ebf5fe6f48a5a358cc4381b67afb0528e62d7424f5cdf8bcd778efd"
+    },
+    {
+      "name": "api/GER.5T8.M.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=GER.5T8.M&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 2479661,
+      "sha256": "6ce29bdd958054b800baa4b22f4d85b1915bc9889d41598148d95bce7d7a3ed1"
+    },
+    {
+      "name": "api/XGDP.FSGOV.json.gz",
+      "url": "https://api.uis.unesco.org/api/public/data/indicators?indicator=XGDP.FSGOV&start=1970&indicatorMetadata=true&version=20261125-0771d5ca",
+      "bytes": 619091,
+      "sha256": "a2c952a872fe8986406ac908209717069ea3479962f3ada7cfbd107add917e6d"
+    },
+    {
+      "name": "terms-and-conditions.html",
+      "url": "https://databrowser.uis.unesco.org/terms-and-conditions",
+      "bytes": 40291,
+      "sha256": "82f9b9c7062b7c5ceee5cba766967c67a4ef7d35d86cbcf0690f88de1b179c07"
+    },
+    {
+      "name": "api-openapi-schema.json",
+      "url": "https://api.uis.unesco.org/api/public/openapi/schema.json",
+      "bytes": 57199,
+      "sha256": "40dde238c823c25d56c1c99a2d758455337dbaad5a8c8831436ab8fc0de3877f"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# Checks the UIS Data API for a new default data version (UIS publishes data
+# releases a few times a year, typically around March and September-November),
+# downloads the kept indicators and rebuilds data/*.csv. Runs monthly (6th, UTC)
+# and commits only when the data changed. A new data version also opens an
+# issue: the README, PACK.md, FACT.md and datapackage.json title, description
+# and version describe a specific release and need a human pass.
+name: update
+on:
+  schedule:
+    - cron: "23 6 6 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Record the current UIS data version
+        id: before
+        run: echo "version=$(node -p 'require("./archive/sources.json").version')" >> "$GITHUB_OUTPUT"
+      - name: Fetch from the UIS Data API
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - name: Commit if the data changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ steps.before.outputs.version }}
+        run: |
+          if git diff --quiet -- data/; then
+            echo "UIS data unchanged; nothing to commit"
+            exit 0
+          fi
+          after=$(node -p 'require("./archive/sources.json").version')
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/ archive/
+          git commit -m "Update education and literacy data from UIS (data version $after)"
+          git push
+          if [ "$after" != "$BEFORE" ]; then
+            gh issue create --title "New UIS data version: $after replaces $BEFORE" \
+              --body "The refresh job rebuilt data/ from UIS data version $after. Update README.md (release, years, What stands out), PACK.md, FACT.md (rerun its command), archive/PROVENANCE.md and the datapackage.json title, description, version and licence credit line, then run the dataset check."
+          fi

@@ -7,7 +7,7 @@
   "licenses": [
     {
       "name": "CC-BY-SA-4.0",
-      "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). UIS Data Browser terms and conditions: \"The work of the UIS is licensed under the Creative Commons Attribution-ShareAlike 4.0 International license.\" The UIS Data API documentation: \"The data is licensed under the Creative Commons Attribution-ShareAlike 4.0 International license.\" ShareAlike: adaptations must be shared under the same licence. Credit: Source: Adapted from UNESCO Institute for Statistics (UIS), https://api.uis.unesco.org/api/public, data version 20261125-0771d5ca, extracted 2026-11-29.",
+      "title": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). UIS Data Browser terms and conditions: \"The work of the UIS is licensed under the Creative Commons Attribution-ShareAlike 4.0 International license.\" The UIS Data API documentation: \"The data is licensed under the Creative Commons Attribution-ShareAlike 4.0 International license.\" ShareAlike: if you share adapted material, license your contributions under CC BY-SA 4.0 or a compatible licence, give appropriate credit, link to the licence and identify changes. Credit: Source: Adapted from UNESCO Institute for Statistics (UIS), https://api.uis.unesco.org/api/public, data version 20261125-0771d5ca, extracted 2026-11-29.",
       "path": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   ],
@@ -79,7 +79,7 @@
           {
             "name": "value",
             "type": "number",
-            "description": "Value as published by UIS (percent, number of children, or percent of GDP; see indicators.csv unit). UIS serves 32-bit floats; values are written as the shortest decimal that is the same 32-bit number. Empty where UIS gives a 0 placeholder with magnitude NA, SUPP, INCLUDED or LOWREL."
+            "description": "Value as published by UIS (percent, number of children, or percent of GDP; see indicators.csv unit). UIS serves 32-bit floats; values are written as the shortest decimal that is the same 32-bit number. Empty where UIS gives a 0 value with magnitude NA (3,159 records) and for eight zero-valued LOWREL records, which are blanked as an editorial quality exclusion (UIS defines LOWREL as a numeric value of low reliability, not as a missing-value code). All 98 NIL zeros remain numeric zero. The build also blanks SUPP and INCLUDED, neither of which occurs in this release."
           },
           {
             "name": "qualifier",
@@ -108,6 +108,11 @@
                 "INCLUDES"
               ]
             }
+          },
+          {
+            "name": "quality_flag",
+            "type": "string",
+            "description": "Dataset-added screening flag. expenditure_gt_30pct_gdp marks expenditure above 30% of GDP, retained as published and requiring verification. Empty does not certify validity."
           }
         ],
         "primaryKey": [

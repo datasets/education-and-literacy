@@ -32,9 +32,12 @@ function tidy(v) {
   return String(v);
 }
 
-// UIS magnitude codes: NA (not applicable), SUPP (suppressed), INCLUDED (counted
-// elsewhere) and LOWREL as served here carry a 0 placeholder, not a measurement.
-// NIL is a real zero (magnitude nil or negligible).
+// UIS magnitude codes: NA (not applicable), SUPP (suppressed) and INCLUDED (counted
+// elsewhere) are missing-value codes, so their values are blanked. LOWREL is a
+// numeric value of low reliability in UIS's definition, not a missing-value code;
+// zero-valued LOWREL records (8 in this release) are blanked as an editorial
+// quality exclusion. NIL is a real zero (magnitude nil or negligible) and is kept.
+// Shares of GDP above 30% are kept as published but flagged in quality_flag.
 const BLANK = new Set(["NA", "SUPP", "INCLUDED"]);
 
 const rows = [];
@@ -51,7 +54,8 @@ for (const ind of INDICATORS) {
     if (!g) continue;
     let value = r.value == null ? "" : tidy(r.value);
     if (BLANK.has(r.magnitude) || (r.magnitude === "LOWREL" && r.value === 0)) value = "";
-    rows.push([r.geoUnit, g.name, g.type, g.group, ind.code, r.year, value, r.qualifier ?? "", r.magnitude ?? ""]);
+    const flag = ind.unit === "percent_of_gdp" && value !== "" && Number(value) > 30 ? "expenditure_gt_30pct_gdp" : "";
+    rows.push([r.geoUnit, g.name, g.type, g.group, ind.code, r.year, value, r.qualifier ?? "", r.magnitude ?? "", flag]);
     if (value !== "") byKey.set(`${r.geoUnit}|${ind.code}|${r.year}`, Number(value));
     n++; y0 = Math.min(y0, r.year); y1 = Math.max(y1, r.year);
   }
@@ -115,7 +119,7 @@ const csv = (v) => { const s = String(v); return /[",\n]/.test(s) ? `"${s.replac
 const order = new Map(INDICATORS.map((i, n) => [i.code, n]));
 rows.sort((a, b) => (a[2] === b[2] ? 0 : a[2] === "country" ? -1 : 1) || a[0].localeCompare(b[0]) || order.get(a[4]) - order.get(b[4]) || a[5] - b[5]);
 mkdirSync("data", { recursive: true });
-writeFileSync("data/education.csv", ["geo_code,geo_name,geo_type,region_group,indicator,year,value,qualifier,magnitude", ...rows.map((r) => r.map(csv).join(","))].join("\n") + "\n");
+writeFileSync("data/education.csv", ["geo_code,geo_name,geo_type,region_group,indicator,year,value,qualifier,magnitude,quality_flag", ...rows.map((r) => r.map(csv).join(","))].join("\n") + "\n");
 notes.sort((a, b) => a[0].localeCompare(b[0]) || a[1].localeCompare(b[1]));
 writeFileSync("archive/consistency-notes.csv", ["check,geo|indicator|year,detail", ...notes.map((r) => r.map(csv).join(","))].join("\n") + "\n");
 writeFileSync("data/indicators.csv", ["indicator,name,topic,level,sex,unit,definition,rows,first_year,last_year", ...meta.map((r) => r.map(csv).join(","))].join("\n") + "\n");

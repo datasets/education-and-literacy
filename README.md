@@ -1,3 +1,7 @@
+Literacy, out-of-school, completion, enrolment and government education spending indicators by country and sex where available, 1970–2026. UNESCO UIS November 2026 release; estimate flags retained. Coverage varies by indicator. CC BY-SA 4.0.
+
+## Coverage and sources
+
 Selected core education indicators for countries and territories with observations in this extract, from the UNESCO Institute for Statistics (UIS), the UN's official source for education statistics and the custodian agency for most of the SDG 4 education indicators. One tidy table holds adult (15+) and youth (15-24) literacy rates, out-of-school rates and numbers, completion rates, gross enrolment ratios and government spending on education as a share of GDP, by sex where UIS publishes it, for 223 countries and territories with data and 37 regional and income-group aggregates, 1970-2026. UIS indicator codes are kept, and so are UIS's flags saying whether a value is a UIS estimate or a national estimate. From the UIS November 2026 data release.
 
 ## What stands out

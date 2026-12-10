@@ -1,7 +1,7 @@
 {
   "name": "education-and-literacy",
-  "title": "Education and literacy by country: literacy, out-of-school, completion, enrolment and spending, 1970-2026 (UNESCO UIS)",
-  "description": "UNESCO Institute for Statistics (UIS) core education indicators by country and territory, SDG region, UIS region and World Bank income group, 1970-2026: adult (15+) and youth (15-24) literacy rates; out-of-school rates and numbers for primary, lower secondary and upper secondary school age; completion rates by level (from 1990); gross enrolment ratios for primary, lower secondary, upper secondary and tertiary; all by sex; and government expenditure on education as % of GDP. Tidy long format with UIS indicator codes and UIS's estimate qualifiers (UIS_EST, NAT_EST) and magnitude codes kept. Source: UIS Data API, November 2026 data release (data version 20261125-0771d5ca). Licence CC BY-SA 4.0 (ShareAlike).",
+  "title": "Education and Literacy by Country, 1970–2026 (UNESCO UIS)",
+  "description": "Literacy, out-of-school, completion, enrolment and government education spending indicators by country and sex where available, 1970–2026. UNESCO UIS November 2026 release; estimate flags retained. Coverage varies by indicator. CC BY-SA 4.0.",
   "status": "monitored",
   "version": "20261125.0.0",
   "licenses": [

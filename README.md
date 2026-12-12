@@ -1,4 +1,4 @@
-Literacy, out-of-school, completion, enrolment and government education spending indicators by country and sex where available, 1970–2026. UNESCO UIS November 2026 release; estimate flags retained. Coverage varies by indicator. CC BY-SA 4.0.
+About 270 million children and young people were out of school in 2025: fewer than the 390 million of 2000, but more than at the low point in 2017. Literacy, school attendance, completion, enrolment and education spending for more than 200 countries since 1970, from UNESCO.
 
 ## Coverage and sources
 

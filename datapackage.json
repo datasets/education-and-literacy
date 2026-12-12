@@ -1,7 +1,7 @@
 {
   "name": "education-and-literacy",
-  "title": "Education and Literacy by Country, 1970–2026 (UNESCO UIS)",
-  "description": "Literacy, out-of-school, completion, enrolment and government education spending indicators by country and sex where available, 1970–2026. UNESCO UIS November 2026 release; estimate flags retained. Coverage varies by indicator. CC BY-SA 4.0.",
+  "title": "Education and Literacy by Country",
+  "description": "About 270 million children and young people were out of school in 2025: fewer than the 390 million of 2000, but more than at the low point in 2017. Literacy, school attendance, completion, enrolment and education spending for more than 200 countries since 1970, from UNESCO.",
   "status": "monitored",
   "version": "20261125.0.0",
   "licenses": [
@@ -214,7 +214,7 @@
   "views": [
     {
       "name": "world-out-of-school-chart",
-      "title": "Out-of-school children, adolescents and youth by school-age level, world (SDG: World), 2000-2025, millions (UIS estimates)",
+      "title": "The number of children out of school stopped falling a decade ago",
       "resources": [
         "education"
       ],
@@ -242,9 +242,16 @@
           "x": {
             "field": "year",
             "type": "quantitative",
-            "title": "Year",
+            "scale": {
+              "domain": [
+                2000,
+                2025
+              ]
+            },
             "axis": {
-              "format": "d"
+              "format": "d",
+              "title": null,
+              "tickCount": 6
             }
           },
           "y": {
@@ -266,9 +273,29 @@
           "order": {
             "field": "indicator",
             "type": "nominal"
-          }
+          },
+          "tooltip": [
+            {
+              "field": "level",
+              "type": "nominal",
+              "title": "School-age level"
+            },
+            {
+              "field": "year",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "millions",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Out of school (millions)"
+            }
+          ]
         }
-      }
+      },
+      "description": "Children, adolescents and young people out of school worldwide, by school-age level, in millions (UNESCO estimates)."
     }
   ]
 }

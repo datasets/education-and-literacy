@@ -13,8 +13,8 @@
   ],
   "sources": [
     {
-      "title": "UNESCO Institute for Statistics (UIS) Data API, indicator data endpoint (keyless)",
-      "path": "https://api.uis.unesco.org/api/public/data/indicators"
+      "title": "UNESCO Institute for Statistics (UIS) Data API, indicator data endpoint (keyless; example: out-of-school children by region)",
+      "path": "https://api.uis.unesco.org/api/public/data/indicators?indicator=OFST.1.CP&geoUnitType=REGIONAL"
     },
     {
       "title": "UIS Data API documentation (licence, qualifier and magnitude codes)",

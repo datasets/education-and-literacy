@@ -231,7 +231,7 @@
             "as": "millions"
           },
           {
-            "calculate": "datum.indicator === 'OFST.1.CP' ? 'Primary school age' : datum.indicator === 'OFST.2.CP' ? 'Lower secondary school age' : 'Upper secondary school age'",
+            "calculate": "datum.indicator === 'OFST.1.CP' ? 'Primary' : datum.indicator === 'OFST.2.CP' ? 'Lower secondary' : 'Upper secondary'",
             "as": "level"
           }
         ],
@@ -263,12 +263,29 @@
           "color": {
             "field": "level",
             "type": "nominal",
-            "title": "School-age level",
+            "title": null,
             "sort": [
-              "Upper secondary school age",
-              "Lower secondary school age",
-              "Primary school age"
-            ]
+              "Upper secondary",
+              "Lower secondary",
+              "Primary"
+            ],
+            "legend": {
+              "orient": "top",
+              "title": null,
+              "columns": 2
+            },
+            "scale": {
+              "domain": [
+                "Upper secondary",
+                "Lower secondary",
+                "Primary"
+              ],
+              "range": [
+                "#111827",
+                "#94a3b8",
+                "#f58518"
+              ]
+            }
           },
           "order": {
             "field": "indicator",

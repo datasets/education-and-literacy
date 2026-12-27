@@ -1,4 +1,4 @@
-About 270 million children and young people were out of school in 2025: fewer than the 390 million of 2000, but more than at the low point in 2017. Literacy, school attendance, completion, enrolment and education spending for more than 200 countries since 1970, from UNESCO.
+In Lesotho 97% of women can read and write, but only 83% of men. Worldwide, about 270 million children and young people were out of school in 2025. Literacy, school attendance, completion, enrolment and education spending for more than 200 countries since 1970, from UNESCO.
 
 ## Coverage and sources
 

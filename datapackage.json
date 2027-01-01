@@ -224,7 +224,7 @@
         "height": 340,
         "transform": [
           {
-            "filter": "datum.geo_code === 'SDG: World' && (datum.indicator === 'OFST.1.CP' || datum.indicator === 'OFST.2.CP' || datum.indicator === 'OFST.3.CP') && datum.year >= 2000 && datum.year <= 2025"
+            "filter": "datum.geo_code === 'SDG: World' && (datum.indicator === 'OFST.1.CP' || datum.indicator === 'OFST.2.CP' || datum.indicator === 'OFST.3.CP') && datum.year >= 2000"
           },
           {
             "calculate": "datum.value / 1e6",
@@ -243,10 +243,8 @@
             "field": "year",
             "type": "quantitative",
             "scale": {
-              "domain": [
-                2000,
-                2025
-              ]
+              "domainMin": 2000,
+              "nice": false
             },
             "axis": {
               "format": "d",
